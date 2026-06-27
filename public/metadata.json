@@ -1,0 +1,18 @@
+{
+  "name": "Gesture Portal",
+  "short_name": "GesturePortal",
+  "description": "A frontend-only webcam gesture interface using MediaPipe Gesture Recognizer.",
+  "start_url": "/gesture-portal/",
+  "scope": "/gesture-portal/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#06b6d4",
+  "permissions": ["camera"],
+  "features": {
+    "camera": true,
+    "webcam_required": false,
+    "keyboard_fallback": true,
+    "backend_required": false,
+    "paid_api_required": false
+  }
+}
